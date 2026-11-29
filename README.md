@@ -12,6 +12,7 @@ Telemetrie, Werbung und Bloatware raus, Gaming-Tweaks rein, Programme mit einem 
 ### [⬇️ CandyTweaks.exe herunterladen](https://github.com/CandyManHype/CandyTweaks-Releases/releases/latest/download/CandyTweaks.exe)
 
 Eine einzige Datei – keine Installation, kein .NET nötig. Deutsch und Englisch.
+Persönliche Freigabe per Lizenzschlüssel.
 
 </div>
 
@@ -56,7 +57,9 @@ Eine einzige Datei – keine Installation, kein .NET nötig. Deutsch und Englisc
 1. [CandyTweaks.exe herunterladen](https://github.com/CandyManHype/CandyTweaks-Releases/releases/latest/download/CandyTweaks.exe) und starten
 2. Windows zeigt beim ersten Start evtl. **„Der Computer wurde durch Windows geschützt“** – die Datei ist nicht signiert.
    Auf **„Weitere Informationen“ → „Trotzdem ausführen“** klicken.
-3. Tipp für den Einstieg: Übersicht → Profil **„Empfohlen“** → **Änderungen anwenden**
+3. **Freischalten:** CandyTweaks zeigt dir deine **PC-Kennung** – schick sie an CandyManHype und gib den Schlüssel ein, den du zurückbekommst.
+   Der Schlüssel gilt nur auf deinem PC. Du hast schon CandyTool? Die PC-Kennung ist dieselbe, CandyTweaks braucht aber einen eigenen Schlüssel.
+4. Tipp für den Einstieg: Übersicht → Profil **„Empfohlen“** → **Änderungen anwenden**
 
 Läuft unter Windows 11 (die meisten Tweaks auch unter Windows 10).
 
