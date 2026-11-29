@@ -38,7 +38,7 @@ Eine einzige Datei – keine Installation, kein .NET nötig. Deutsch und Englisc
 
 ### 👤 Profile
 - Fertige Profile („Empfohlen“, „Gaming-PC“, „Nur Privatsphäre“) oder den **eigenen Stand speichern** – nach einer Neuinstallation mit einem Klick wieder herstellen
-- Auch ohne Oberfläche: `CandyTweaks.exe --apply "Gaming PC"` (mit `--dry-run` nur anzeigen)
+- Auch ohne Oberfläche: `CandyTweaks.exe --apply gaming` (mit `--dry-run` nur anzeigen)
 
 ### 👁️ Wächter
 - Prüft nach der Anmeldung und nach Windows-Updates, ob Windows Einstellungen zurückgesetzt oder entfernte Apps wieder installiert hat – meldet oder korrigiert automatisch
